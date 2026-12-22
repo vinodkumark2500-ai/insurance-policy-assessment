@@ -46,3 +46,5 @@ The monitor samples system-wide CPU usage. After the configured number of consec
 4. Load user-wise aggregation.
 5. Schedule a message a minute in the future and watch its status.
 6. Inspect `/api/monitor/cpu`; test restart behavior only in a controlled environment.
+# insurance-policy-assessment
+Backend assessment project built using Node.js, Express.js, MongoDB, and Worker Threads, with CPU monitoring and scheduled message processing. React.js is used for the frontend dashboard to interact with and demonstrate the backend APIs.
